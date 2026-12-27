@@ -19,3 +19,5 @@ jobs:
       - run: npx prisma generate
       - name: Type check
         run: npx tsc --noEmit -p .
+      - name: Run unit tests
+        run: npm test

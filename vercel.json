@@ -2,6 +2,11 @@
   "buildCommand": "bash scripts/vercel-build.sh",
   "framework": "nextjs",
   "regions": ["bom1"],
+  "git": {
+    "deploymentEnabled": {
+      "feature/triq-v2-m1-quality-gates": false
+    }
+  },
   "crons": [
     { "path": "/api/cron/monthly-fees", "schedule": "0 2 1 * *" },
     { "path": "/api/cron/rewards-expiry", "schedule": "30 21 * * *" },
